@@ -2,7 +2,7 @@
 // install and served cache-first afterwards, so an installed home-screen app
 // starts without a network connection.  Increment CACHE_VERSION whenever any
 // precached file changes; the new worker replaces the old cache on activation.
-const CACHE_VERSION = "starmap-2026-10-24b";
+const CACHE_VERSION = "starmap-2026-12-13";
 const PRECACHE_URLS = [
   "./",
   "index.html",

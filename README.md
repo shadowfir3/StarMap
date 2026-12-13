@@ -7,7 +7,7 @@ nebulae over a calibrated picture of the Milky Way, by default in the Galactic
 reference frame; three Python builders regenerate the snapshot from WGSN,
 SIMBAD, Gaia DR3, VizieR and Wikimedia Commons.
 
-Current version: **V2.0** (see [Versioning](#versioning)).
+Current version: **V2.1** (see [Versioning](#versioning)).
 
 ![Default view: Sol inside the 15 light-year visibility sphere, Galactic frame](star-map-preview.png)
 
@@ -578,7 +578,7 @@ The galaxy picture is an illustration whose arm layout is not a measurement.
 
 The application carries a two-part version number, major.minor, declared as
 the global `window.STAR_MAP_VERSION` at the top of `app.js` and shown dimly as
-`V2.0` in the lower-right corner of the map. The minor number is raised for
+`V2.1` in the lower-right corner of the map. The minor number is raised for
 new features and visible changes in behaviour; the major number is raised for
 changes that alter data formats, the coordinate frame or established
 behaviour. Patch levels are not used. The data snapshot has its own date in
@@ -589,6 +589,7 @@ this file agree.
 
 | Version | Date | Content |
 | --- | --- | --- |
+| V2.1 | 2026-12-13 | Refreshed the IAU/WGSN names from the live catalog. Applied eight names to existing records, including seven positioned stars, and added 15 WGSN entries without distances to the CSV. Astrometry comes from the 2026-10-19 snapshot. |
 | V2.0 | 2026-10-24 | Galactic reference frame as the default display frame (major: the displayed coordinate frame changed; the catalog files remain ICRS); equatorial frame selectable; galaxy background with its builder and tests; contact lines with a transparency slider (default 75 %); display settings persisted in `localStorage` with a Defaults button; grid intervals extended to 10,000 ly; wider orthographic depth range. |
 | V1.0 | 2026-10-19 | First numbered version: observation mode, contact lines, display settings, nearest-stars list, touch input, installable web app with offline cache, black-hole icon. |
 

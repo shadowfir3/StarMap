@@ -1,7 +1,7 @@
 // Application version, major.minor only.  Raise the minor number for new
 // features and the major number for changes that alter data formats, the
 // coordinate frame or established behaviour.  Shown in the lower-right corner.
-window.STAR_MAP_VERSION = "2.0";
+window.STAR_MAP_VERSION = "2.1";
 
 (() => {
   "use strict";

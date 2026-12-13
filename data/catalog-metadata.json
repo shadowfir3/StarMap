@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-10-19T16:34:31Z",
+  "generatedUtc": "2026-12-13T22:36:07Z",
   "selectionRule": {
     "officialIauNames": true,
     "brightVLessThan": 4.0,
@@ -91,9 +91,16 @@
     "simbadTap": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync",
     "gaiaTap": "https://gea.esac.esa.int/tap-server/tap/sync"
   },
-  "wgsnCandidateCount": 652,
+  "wgsnCandidateCount": 675,
   "brightCandidateCount": 513,
   "simbadNamedCandidateCount": 2537,
-  "catalogRowCount": 4509,
-  "renderableRowCount": 3174
+  "catalogRowCount": 4524,
+  "renderableRowCount": 3174,
+  "refresh": {
+    "scope": "IAU WGSN names",
+    "baseAstrometrySnapshotUtc": "2026-10-19T16:34:31Z",
+    "newOfficialNames": 23,
+    "matchedExistingRows": 8,
+    "unpositionedWgsnRowsAdded": 15
+  }
 }
